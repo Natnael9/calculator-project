@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel = "stylesheet" href = "decorate.css">
+</head>
+
+<body>
+
+    
+    <div id = "contain">
+    <div id = expression ></div>
+    <input type="text" id = "display" >
+
+    <button id = "division" onclick = "operate('/')">/</button>
+    <button id = "multiplication" onclick = "operate('*')">*</button>
+    <button id = "subtraction" onclick = "operate('-')">-</button>
+    <button id ="addition" onclick = "operate('+')">+</button>
+    
+
+    <button id = "seven " onclick = "appendNumber(7)">7</button>
+    <button id = "eight" onclick = "appendNumber(8)">8</button>
+    <button id = "nine" onclick = "appendNumber(9)">9</button>
+    <button id ="clear" onclick = "clr()">Clr</button>
+    
+    
+
+    <button id = "four" onclick = "appendNumber(4)">4</button>
+    <button id = "five" onclick = "appendNumber(5)">5</button>
+    <button id ="six" onclick = "appendNumber(6)">6</button>
+    
+
+    <button id = "one" onclick = "appendNumber(1)">1</button>
+    <button id = "two" onclick = "appendNumber(2)">2</button>
+    <button id = "three" onclick = "appendNumber(3)">3</button>
+    <button id = "equals" onclick = "equals()">=</button>
+    
+
+    <button id = "zero" onclick = "appendNumber(0)">0</button>
+    <button id = "point" onclick = "appendNumber('.')">.</button>    
+    </div>
+
+</body>
+<script src = "code.js"></script>
+
+</html>
